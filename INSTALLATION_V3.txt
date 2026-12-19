@@ -1,0 +1,24 @@
+TIMEGENBENCH PRO V3 — APPLICATION COMPLÈTE
+=========================================
+
+Si l'ancienne version fonctionne déjà (mise à jour recommandée) :
+1. Dans VS Code, arrêter Streamlit avec Ctrl+C.
+2. Télécharger et extraire ce ZIP dans un NOUVEAU dossier temporaire.
+3. Ouvrir ce dossier extrait : app.py et requirements.txt doivent être directement visibles.
+4. Copier tout son contenu (fichiers et dossiers) dans le dossier TimeGenBench_Pro
+   que vous utilisiez déjà. Accepter la fusion des dossiers et le remplacement des fichiers.
+   Ne jamais supprimer l'ancien dossier TimeGenBench_Pro !
+5. Vérifier que l'ancien fichier .streamlit/secrets.toml et votre archive ZIP dans experiments/
+   sont toujours présents. Cette distribution ne les contient pas, donc elle ne les remplace pas.
+6. Dans le terminal VS Code de l'ancien dossier :
+   python -m streamlit run app.py
+
+Si vous préférez installer dans un nouveau dossier :
+- Copier vous-même .streamlit/secrets.toml et le ZIP de résultats dans experiments/.
+- python -m pip install -r requirements.txt
+- python -m streamlit run app.py
+
+Dans la navigation, cliquer Vue d’ensemble, sous Laboratoire.
+Le design V3 inclut une navigation à boutons directs, un laboratoire redessiné, une timeline
+animée et les mêmes fonctions de prévision et de Copilot que la V2.
+Aucun calcul Colab ne doit être relancé. Les scores pilotes restent des résultats pilotes.
